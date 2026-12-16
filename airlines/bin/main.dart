@@ -323,7 +323,7 @@ void viewPassengerBookings(List<Booking> bookings, List<Flight> flights, List<Pa
     ),
   );
 
-  if (passenger.id == 0) {
+  if (passenger.email == email) {
     print('--> [Error] No passenger found with this email.');
     return;
   }
